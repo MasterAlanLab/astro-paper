@@ -25,9 +25,9 @@ description: 收集与整理艾伦在网上发现和使用过的常见 VPS 商�
 
 ## 常用 VPS 商家对比盘点
 
-#### 1. 搬瓦工 (BandwagonHost / BWH)
+### 1. 搬瓦工（BandwagonHost / BWH）
 
-官网地址： [BandwagonHost](https://cutt.ly/qywJNWzd)
+官网地址：[BandwagonHost](https://5url.to/bandwagon)
 
 - **定位**：老牌高端优化线路商家
 - **代表线路**：美西 DC6 / DC9 CN2 GIA、香港 CN2 GIA
@@ -38,17 +38,18 @@ description: 收集与整理艾伦在网上发现和使用过的常见 VPS 商�
   - 价格较高。
 - **适用场景**：高品质个人博客/企业建站、对网络延迟和速度有极高要求的场景。
 
-#### 2. DMIT
+### 2. DMIT
 
-官网地址： [DMIT](https://cutt.ly/YywJIzY0)
+官网地址：[DMIT](https://5url.to/dmit)
 
 - **定位**：专注于高品质网络线路的高端云厂商
-- **代表线路**：美西 PBR/Pro (CN2 GIA)、香港 Pro (CMI/CN2 GIA)
+- **代表线路**：美西 PBR/Pro（CN2 GIA）、香港 Pro（CMI/CN2 GIA）
 - **优点**：
-  - 带宽给得非常大，IP 质量表现一般，网络表现极其稳定。
+  - 带宽给得非常大，网络表现极其稳定。
   - 防 DDoS 保护能力强。
 - **缺点**：
   - 热门优化线路经常处于断货状态，且价格偏高。
+  - IP 质量表现一般。
 - **适用场景**：专业建站、外贸电商服务器、要求极高稳定性与大带宽的用户。
 
 ---

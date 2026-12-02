@@ -44,11 +44,7 @@ description: 记录一次通过 Google Play 订阅 Claude Pro 的实操过程，
 
 众所周知，Anthropic 对 IP 环境比较敏感。我一开始换了好几个节点，Claude 的 Android App 都没法正常登录。最后没办法，我试了一下 `Cloudflare WARP`，结果反而成功了。
 
-`Cloudflare WARP` 官方下载地址：
-
-[https://developers.cloudflare.com/cloudflare-one/team-and-resources/devices/cloudflare-one-client/download/](https://developers.cloudflare.com/cloudflare-one/team-and-resources/devices/cloudflare-one-client/download/)
-
-根据你自己的操作系统，下载对应版本安装即可。我这边安装的是 macOS 版本。
+`Cloudflare WARP` 可以在 [Cloudflare 官方下载页](https://developers.cloudflare.com/cloudflare-one/team-and-resources/devices/cloudflare-one-client/download/)获取，根据你自己的操作系统，下载对应版本安装即可。我这边安装的是 macOS 版本。
 
 安装好以后，建议先把其他代理工具关掉，至少把 `TUN` 模式或者增强模式退出，然后再打开 `WARP`。它的界面很简单，基本就是一个大按钮，打开就能用。
 
@@ -94,13 +90,13 @@ PS：换区这件事主要针对已经绑定过银行卡的账号。比如我的
 
 我自己的体验是：如果使用一些普通机房节点，登录时很容易报错 `An error has occurred`；但切到 `Cloudflare WARP` 之后，就可以直接正常登录。
 
-至少就我这次通过 `Google Play` 订阅的经历来看，并不需要额外准备家宽，静态住宅IP之类的代理。
+至少就我这次通过 `Google Play` 订阅的经历来看，并不需要额外准备家宽、静态住宅 IP 之类的代理。
 
 登录成功以后，点击 `Upgrade`，然后按提示升级到 `Pro` 订阅即可，整个扣费流程还是挺丝滑的。
 
-我认为这一套流程中，最关键的就是要使用 cloudflare warp，warp 的出口虽然说是一个机房IP，但是比很多所谓的 `家宽` 要干净多了，后续使用时，也都在 warp 开启的情况下使用，我想试试看这个号能撑多久。
-
 ![Claude App 内升级到 Pro 的界面](image-8.png)
+
+我认为这一套流程中，最关键的就是使用 `Cloudflare WARP`。WARP 的出口虽然是机房 IP，但比很多所谓的“家宽”要干净多了。后续我也都会在开启 WARP 的情况下使用，想试试看这个号能撑多久。
 
 ## 最后
 

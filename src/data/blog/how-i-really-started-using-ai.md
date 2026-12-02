@@ -12,12 +12,13 @@ tags:
   - Workflow
   - Productivity
   - Translation
-description: 这是《My AI Adoption Journey》的翻译，我觉得实在有必要提供一份中文版，想学习AI如何使用的人都应该看看。
+description: 这是《My AI Adoption Journey》的翻译，我觉得实在有必要提供一份中文版，想学习如何使用 AI 的人都应该看看。
 ---
 
-> 译者注：本文为翻译文章，原文作者是 [@mitchellh](https://x.com/mitchellh)
-> 原文标题：**My AI Adoption Journey**
-> 原文链接：[https://mitchellh.com/writing/my-ai-adoption-journey](https://mitchellh.com/writing/my-ai-adoption-journey)
+> **译者注**：本文为翻译文章，原文作者是 [@mitchellh](https://x.com/mitchellh)。
+>
+> - 原文标题：**My AI Adoption Journey**
+> - 原文链接：[https://mitchellh.com/writing/my-ai-adoption-journey](https://mitchellh.com/writing/my-ai-adoption-journey)
 
 我在采用任何真正有分量的工具时，几乎都会经历三个阶段：（1）低效期，（2）勉强够用期，最后才是（3）工作流乃至生活都被改变的发现期。
 
@@ -68,7 +69,7 @@ description: 这是《My AI Adoption Journey》的翻译，我觉得实在有必
 
 和前一步类似，我一开始也觉得这事既不成功又挺烦人。但很快我又发现了一些特别有帮助的工作类型：
 
-- 深度研究类任务。比如让我让智能体去扫描某个领域，找出某种语言下、带某种许可证类型的所有库，并分别写出多页摘要，分析它们的优点、缺点、开发活跃度、社区舆论等等。
+- 深度研究类任务。比如我让智能体去扫描某个领域，找出某种语言下、带某种许可证类型的所有库，并分别写出多页摘要，分析它们的优点、缺点、开发活跃度、社区舆论等等。
 - 并行尝试我脑子里一些模糊的想法——那些我没时间亲自起步的点子。我并不指望它们产出什么我会直接上线的成果，但也许能在第二天我真正开始做这个任务时，帮我照亮一些原本根本没意识到的未知问题。
 - Issue 和 PR 的分流、审查。智能体很会用 gh（GitHub CLI），所以我手动写了个小脚本，能很快并行拉起一堆智能体去分流 issue。我要强调的是：我不会允许智能体直接回复 issue；我只是想在第二天收到一些报告，帮助我把注意力引向那些高价值或者低成本的任务。
 
